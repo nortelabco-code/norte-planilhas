@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Como fazer uma campanha de doação de pessoas físicas para projeto da Lei Rouanet: quem pode doar, limite de 6%, depósito, recibo e calendário até 31/12.">
+<link rel="canonical" href="https://nortelabpro.com/campanha-de-doacao-lei-rouanet">
+<title>Campanha de doação na Lei Rouanet: passo a passo · Norte Lab</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BYEGJBP5TS"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-BYEGJBP5TS');
+</script>
+<style>
+:root{--bg:#F6F8F7;--surface:#fff;--ink:#14293F;--muted:#55677A;--line:#DAE2E7;--accent:#17766A;--accent-ink:#fff;--tint:#E8F3F1;--gold:#F4B63F;--gold-ink:#14293F;--hero1:#0F2740;--hero2:#12594F;--shadow:0 6px 24px rgba(15,39,64,.08)}
+@media (prefers-color-scheme: dark){:root{--bg:#0C1824;--surface:#14263A;--ink:#E7EEF4;--muted:#9DB0C2;--line:#284057;--accent:#3DBBA9;--accent-ink:#06211D;--tint:#173733;--shadow:0 6px 24px rgba(0,0,0,.35);color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,var(--hero1) 0%,var(--hero2) 100%);color:#fff;padding:22px 0 54px}
+.mark{font-weight:800;letter-spacing:.2em;font-size:14px;color:#BFEDE5}
+.eyebrow{display:inline-block;margin-top:34px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:4px 12px;border-radius:99px;font-size:13.5px;font-weight:600;color:#DDF6F1}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.07;margin:14px 0 14px;letter-spacing:-.015em;max-width:760px}
+.lede{font-size:clamp(17px,2.4vw,20px);color:#D4E6EE;max-width:700px;margin:0 0 24px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cta{display:inline-block;background:var(--gold);color:var(--gold-ink);text-decoration:none;font-weight:800;padding:16px 26px;border-radius:12px;font-size:18px;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.cta:hover{filter:brightness(1.05)}
+.cta:focus-visible,.btn:focus-visible,.link2:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.link2{color:#CFE5EC;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;font-size:14.5px;color:#D4E6EE}
+.chips span::before{content:"✓ ";color:var(--gold);font-weight:800}
+section{padding:46px 0 6px}
+h2{font-size:clamp(25px,4vw,34px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 22px;max-width:720px}
+.pains{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.pain{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.pain b{display:block;font-size:18px;margin-bottom:4px}
+.pain span{color:var(--muted);font-size:15.5px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));align-items:stretch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;box-shadow:var(--shadow);position:relative}
+.card.feat{border:2px solid var(--accent)}
+.badge{position:absolute;top:-13px;left:18px;background:var(--accent);color:var(--accent-ink);font-size:12.5px;font-weight:800;padding:3px 12px;border-radius:99px;letter-spacing:.02em}
+.card h3{margin:0 0 2px;font-size:20px;line-height:1.2}
+.for{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.p{font-size:38px;font-weight:800;line-height:1.1;margin:8px 0 2px}
+.p small{font-size:15px;font-weight:600;color:var(--muted)}
+.meta{font-size:14px;color:var(--muted);margin:0 0 10px}
+.card ul{list-style:none;padding:0;margin:8px 0 18px;font-size:15.5px;flex:1}
+.card li{padding:5px 0 5px 24px;position:relative}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.btn{display:block;text-align:center;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:800;padding:14px 16px;border-radius:11px;font-size:17px;margin-top:auto}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line);font-weight:700;font-size:15px;padding:11px 14px;margin-top:10px}
+.small{font-size:14px;color:var(--muted);margin:8px 0 0;text-align:center}
+.vs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.col{border-radius:16px;padding:20px;border:1px solid var(--line);background:var(--surface)}
+.col.us{background:var(--tint);border-color:var(--accent)}
+.col h3{margin:0 0 8px;font-size:19px}
+.col ul{margin:0;padding-left:20px;font-size:15.5px}
+.col li{margin:5px 0}
+.note{background:var(--tint);border-radius:12px;padding:14px 18px;font-size:15px;margin-top:20px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 60px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;display:grid;place-items:center}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:15px}
+.guar{display:flex;gap:18px;align-items:flex-start;background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+.guar .ico{font-size:34px;line-height:1}
+.guar h3{margin:0 0 6px;font-size:21px}
+.guar p{margin:0;color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:15px 0}
+summary{cursor:pointer;font-weight:700;font-size:17.5px}
+details p{margin:9px 0 0;color:var(--muted)}
+.final{margin-top:46px;background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;border-radius:20px;padding:34px 24px;text-align:center}
+.final h2{color:#fff}
+.final p{color:#D4E6EE;margin:0 auto 20px;max-width:560px}
+footer{margin:40px 0 0;padding:22px 0 40px;font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line)}
+.ok{background:var(--tint);border:1px solid var(--accent);border-radius:14px;padding:18px 20px;margin:26px 0 8px}
+.ok b{font-size:20px}
+@media (max-width:560px){.hero{padding-bottom:40px}.cta{width:100%;text-align:center}.guar{flex-direction:column}}
+.pl{display:block;text-decoration:none;color:inherit}
+.pl:hover{border-color:var(--accent)}
+.pl em{display:block;margin-top:8px;font-style:normal;font-weight:700;color:var(--accent)}
+.one{max-width:660px}
+.lst{margin:0;padding-left:20px}
+.lst li{margin:6px 0}
+.sticky{display:none}
+@media (max-width:760px){
+.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:12px;align-items:center;justify-content:space-between;background:var(--surface);border-top:1px solid var(--line);padding:10px 14px;box-shadow:0 -6px 18px rgba(15,39,64,.14)}
+.sticky b{font-size:15px;line-height:1.2;display:block}
+.sticky small{display:block;color:var(--muted);font-size:12.5px;font-weight:400}
+.sticky .btn{margin:0;padding:12px 18px;white-space:nowrap;font-size:16px}
+body{padding-bottom:78px}
+}
+.tpl{background:var(--surface);border:1.5px dashed var(--accent);border-radius:14px;padding:18px 20px;white-space:pre-wrap;font-size:15.5px;line-height:1.55;overflow-wrap:anywhere;margin:0;max-width:760px}
+.tplbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 10px;max-width:760px}
+.tplbar b{font-size:16px}
+.copy{background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:10px 16px;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.items{counter-reset:i;list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:760px}
+.items li{counter-increment:i;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 18px 15px 60px;position:relative}
+.items li::before{content:counter(i);position:absolute;left:16px;top:15px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;display:grid;place-items:center}
+.items b{display:block}
+.items span{color:var(--muted);font-size:15.5px}
+.prose{max-width:760px}
+.prose li{margin:7px 0}
+.big{font-size:clamp(19px,3vw,23px);font-weight:800;line-height:1.35}
+.tbl{overflow-x:auto;max-width:760px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--surface)}
+th,td{border:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top}
+th{background:var(--tint)}
+.src{font-size:14.5px;color:var(--muted);max-width:760px}
+.src a{color:var(--accent);overflow-wrap:anywhere}
+.src li{margin:6px 0}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="mark">NORTE LAB</div>
+<span class="eyebrow">Guia gratuito · doação de pessoas físicas</span>
+<h1>Campanha de doação na Lei Rouanet: como captar de pessoas físicas até 31/12</h1>
+<p class="lede">O que o doador precisa saber, o que o seu projeto precisa ter pronto, o passo a passo do depósito e do recibo de mecenato, e um modelo de mensagem para copiar. Com as fontes oficiais.</p>
+<div class="cta-row"><a class="cta" data-nav="guia_doacao_passos" href="#passos">Ver o passo a passo</a><a class="link2" data-pos="guia_doacao_topo" href="https://pay.kiwify.com.br/l1GtFdv" rel="noopener">Quero o material pronto · R$ 397</a></div>
+<div class="chips"><span>Modelo de mensagem para copiar</span><span>Fontes: lei, norma e Receita Federal</span><span>Conferido em 02/12/2026</span></div>
+</div></header>
+<main class="wrap">
+<section><h2>Como a doação de pessoa física funciona</h2><p class="sub">Quem declara o imposto de renda pelo modelo completo e tem imposto devido pode destinar parte dele a projetos culturais aprovados na Lei Rouanet, dentro de um limite. O doador deposita na conta do projeto durante o ano e informa a doação na declaração do ano seguinte. Por isso muitas campanhas acontecem no fim do ano: o depósito feito até 31 de dezembro de 2026 entra na declaração de 2027. Este guia é para quem já tem um projeto aprovado e quer pedir essas doações do jeito certo.</p></section>
+<section><h2>O que o doador precisa saber</h2><p class="sub">Use estes pontos no convite, com a fonte, e deixe a conta do imposto para o contador de cada pessoa.</p><ol class="items"><li><b>Quem pode abater</b><span>Quem declara pelas deduções legais (modelo completo) e tem imposto devido (Receita Federal). Na prática, quem usa o desconto simplificado não tem como abater a doação.</span></li><li><b>Quanto pode destinar</b><span>Até 6% do imposto devido. O limite é um só para as destinações incentivadas somadas, como os fundos da criança e do idoso: quem já destinou a outras causas tem menos margem (Receita Federal).</span></li><li><b>Quando</b><span>Durante o ano. A doação é informada na declaração do ano seguinte, na ficha "Doações Efetuadas": depósito feito em 2026 entra na declaração de 2027 (Receita Federal).</span></li><li><b>Quanto é abatido</b><span>Depende do enquadramento do projeto. No art. 18 da Lei 8.313 o valor pode ser abatido por inteiro, dentro do limite; no art. 26, só uma parte (80% da doação, para pessoa física). Confira o enquadramento na portaria ou no Salic antes de falar em abatimento.</span></li><li><b>O recibo</b><span>O doador deve pedir e guardar o recibo, emitido em nome dele. É o documento que usa na declaração (Receita Federal).</span></li><li><b>O contador</b><span>Quem confirma se vale e quanto abate é o contador do doador. O seu convite não precisa trazer simulação de imposto.</span></li></ol></section>
+<section id="passos"><h2>O seu projeto está pronto para receber?</h2><p class="sub">Seis conferências antes da primeira mensagem.</p><ol class="items"><li><b>Projeto aprovado e portaria de captação publicada</b><span>A captação começa depois da portaria de autorização (art. 47 da IN MinC nº 29/2026), e o que entrar fora do prazo da portaria não é considerado (art. 54, § 3º). Confira a data-limite antes de divulgar.</span></li><li><b>Conta de captação do projeto</b><span>Os recursos vão para uma conta específica do projeto (Lei 8.313, art. 29); na Rouanet, o Ministério abre a conta no Banco do Brasil (IN, art. 53). Nunca peça depósito em conta pessoal.</span></li><li><b>Enquadramento conhecido: art. 18 ou art. 26</b><span>É ele que define o que você pode dizer sobre abatimento. Na dúvida, não prometa abatimento total.</span></li><li><b>Depósito identificado</b><span>O depósito na conta de captação é identificado com o CPF de quem deposita e a indicação de doação (IN, art. 54, § 1º). Antes de divulgar, confirme qual forma de pagamento identifica o doador no seu projeto: se o CPF não aparecer, o depósito pode não gerar recibo.</span></li><li><b>Quem emite o recibo, e em quanto tempo</b><span>Defina antes. O recibo sai em nome do doador, e ele precisa dele para a declaração.</span></li><li><b>Marcas e contrapartidas dentro da regra</b><span>Use as marcas obrigatórias da Lei Rouanet (IN, art. 21). Na doação, quem apoia não tem finalidade promocional (Lei 8.313, art. 23): não prometa divulgação da marca nem vantagem financeira ou material em troca.</span></li></ol></section>
+<section><h2>Calendário sugerido até 31/12</h2><p class="sub">Uma sugestão de ritmo para este ano. Ajuste ao seu projeto e às suas datas.</p><ol class="steps"><li><b>Até 8/12 · Preparar</b><span>Texto da campanha, instruções de depósito, modelo de recibo e a lista de quem vai receber o convite: só gente que já conhece o projeto.</span></li><li><b>9 a 15/12 · Primeiro convite</b><span>Mensagens individuais, por WhatsApp ou e-mail, a alunos, público e apoiadores. Sem lista comprada e sem disparo em massa.</span></li><li><b>16 a 24/12 · Reforço</b><span>Lembrete curto, respostas às dúvidas e recibos emitidos em dia para quem já depositou.</span></li><li><b>26 a 31/12 · Última semana</b><span>Lembrete final: o depósito precisa ser feito dentro do ano. Não deixe para o último dia e confira o horário do banco.</span></li></ol></section>
+<section id="modelo"><h2>Modelo de mensagem para o doador</h2><p class="sub">Troque o que está entre colchetes e apague o que não se aplica. Envie a quem conhece o projeto, uma pessoa por vez. É um ponto de partida, não uma garantia de doação.</p><div class="tplbar"><b>Modelo</b><button type="button" class="copy" data-copy="modelo-doacao">Copiar o modelo</button></div><div class="tpl" id="modelo-doacao">Assunto: Apoio ao [nome do projeto] até 31/12
+
+Olá, [nome], tudo bem?
+
+Escrevo porque você conhece o [nome do projeto], [o projeto em uma frase]. Ele é um projeto aprovado na Lei Rouanet (Pronac [número]) e está recebendo doações de pessoas físicas.
+
+Quem declara o imposto de renda pelo modelo completo e tem imposto devido pode destinar parte dele a projetos culturais, dentro do limite da lei: até 6% do imposto devido. Para entrar na declaração do ano que vem, o depósito precisa ser feito até 31/12/[ano].
+
+[Projeto do art. 18: O valor doado pode ser abatido por inteiro, dentro do limite.]
+[Projeto do art. 26: Só parte do valor doado é abatida: a lei prevê 80% da doação de pessoa física.]
+
+Como fazer: [dados da conta de captação do projeto e a forma de pagamento que identifica o seu CPF]. Depois, envie o comprovante para [e-mail], e eu emito o recibo em seu nome.
+
+Isto não é recomendação de imposto: o seu contador confirma se vale para o seu caso. Se preferir não participar, tudo bem, e obrigado por ler até aqui.
+
+[seu nome] · [telefone ou e-mail]</div></section>
+<section><h2>Recibo de mecenato: o que é e quem emite</h2><ul class="prose"><li><b>O que é:</b> o documento que comprova a doação ou o patrocínio e que o doador usa na declaração. A Receita Federal recomenda pedir sempre o recibo, em nome de quem apoiou.</li><li><b>Quem emite:</b> o proponente, ou quem ele delegar, depois que o depósito é identificado. O sistema e o prazo seguem a norma em vigor: confira antes de prometer uma data ao doador.</li><li><b>O que costuma constar:</b> o modelo oficial de Comunicado de Mecenato traz o tipo da operação (doação ou patrocínio, art. 26 ou art. 18), o valor, a data e os dados do depósito, os dados de quem apoiou, os dados do projeto (nome, Pronac e data da aprovação) e do proponente, e a assinatura. O mesmo modelo pede que se junte o extrato que comprova o depósito. É um modelo anterior: o formulário atual pode ser diferente.</li><li><b>O que guardar:</b> cópia do recibo, comprovante do depósito e uma lista dos recibos emitidos, com data e valor.</li></ul></section>
+<section><h2>Erros que derrubam uma campanha</h2><div class="pains"><div class="pain"><b>Pedir antes da portaria</b><span>O que entra fora do prazo autorizado não é considerado (IN, art. 54, § 3º).</span></div><div class="pain"><b>Depósito sem o CPF do doador</b><span>Sem identificação, o recibo pode não sair e o doador não tem o que informar.</span></div><div class="pain"><b>Prometer "custo zero" ou restituição</b><span>Depende do enquadramento e da declaração de cada pessoa. No art. 26, só parte é abatida.</span></div><div class="pain"><b>Prometer algo em troca ao doador</b><span>A doação não tem finalidade promocional (Lei 8.313, art. 23). Não prometa divulgação nem vantagem.</span></div><div class="pain"><b>Deixar o recibo para depois</b><span>O doador precisa do recibo em nome dele para a declaração.</span></div><div class="pain"><b>Divulgar só no último dia</b><span>O depósito precisa ser feito dentro do ano. Dê tempo para a pessoa se organizar.</span></div></div></section>
+<section><h2>Quer o material pronto para a sua campanha?</h2><p class="sub">A Norte monta, a partir das informações do seu projeto, o material que você usa para convidar os doadores.</p><div class="card feat one"><div class="badge">Kit de captação</div><h3>Kit de captação · versão para pessoas físicas</h3><p class="for">Para quem tem projeto aprovado e vai pedir doações de pessoas físicas. A versão para empresas, pelo mesmo preço, traz apresentação, cotas e lista de empresas.</p><div class="p"><small>R$</small> 397</div><p class="meta">Entrega em 5 dias · 1 rodada de ajustes · pagamento único</p><ul><li>Guia de doação: quem pode doar, o limite, o passo a passo do depósito, do recibo e da declaração</li><li>Mensagem-padrão para a sua rede (WhatsApp e e-mail) e um lembrete para o fim do ano</li><li>Textos para 3 a 5 cards de rede social e a legenda do post</li><li>8 a 12 perguntas frequentes de quem vai doar</li><li>Roteiro da campanha, com calendário e planilha de acompanhamento</li></ul><a class="btn" data-pos="guia_doacao_meio" href="https://pay.kiwify.com.br/l1GtFdv" rel="noopener">Contratar o kit</a><a class="btn alt" data-nav="guia_doacao_kit" href="/kit-captacao-patrocinio">Ver o que vem no kit nas duas versões</a><p class="small">Reembolso integral se você cancelar antes de a produção começar.</p></div><div class="note one">Como a entrega leva 5 dias a partir do briefing completo, contrate com folga para a campanha rodar antes de 31/12. Isso não é prazo da Norte nem promessa de resultado: é o calendário da declaração de imposto de renda.</div></section>
+<section><h2>Perguntas frequentes</h2><details><summary>Qualquer pessoa pode doar e abater?</summary><p>Não. A Receita Federal limita o abatimento a quem declara pelo modelo completo e tem imposto devido, até 6% do imposto devido. Por isso o convite funciona melhor para quem já conhece o projeto e pode confirmar com o contador se vale para o seu caso. Evite mensagens em massa a desconhecidos.</p></details><details><summary>O projeto ainda não tem portaria de captação. Posso pedir doação?</summary><p>Não como incentivo fiscal: a captação só começa depois da portaria de autorização (IN MinC nº 29/2026, art. 47), e o que entrar fora do prazo da portaria não é considerado (art. 54, § 3º). Se o projeto vai ser enviado em 2027, o envio de propostas reabre depois de fechar em 31/10/2026: confira a data na norma em vigor, porque uma nova instrução normativa foi colocada em consulta pública em novembro de 2026.</p></details><details><summary>Posso receber a doação por Pix?</summary><p>Depende de o pagamento identificar o CPF do doador na conta do projeto, que é a regra do depósito (IN, art. 54, § 1º). Confirme com o banco ou com o Ministério a forma aceita para o seu projeto antes de divulgar. Algumas campanhas orientam depósito identificado ou TED com a finalidade preenchida.</p></details><details><summary>Doação e patrocínio: qual é a diferença?</summary><p>Em termos simples, o patrocínio tem finalidade promocional, com divulgação da marca de quem apoia, e a doação não (Lei 8.313, art. 23). O enquadramento muda o quanto é abatido: no art. 26, 80% do valor da doação e 60% do patrocínio, para pessoa física.</p></details><details><summary>Posso oferecer algo em troca a quem doar?</summary><p>Na doação, quem apoia não tem finalidade promocional (Lei 8.313, art. 23). No patrocínio, a lei trata como infração o recebimento de vantagem financeira ou material (art. 23, § 1º). Para qualquer contrapartida, confira antes a regra do Ministério. Na dúvida, agradeça sem prometer nada.</p></details><details><summary>A Norte faz a campanha por mim?</summary><p>A Norte produz o material: guia de doação, mensagens, textos de cards, perguntas frequentes e roteiro. Quem convida os doadores e recebe os depósitos é o proponente. Não há promessa de doações nem de resultado.</p></details></section>
+<section><h2>Fontes</h2><ul class="src"><li><a href="https://planalto.gov.br/ccivil_03/leis/L8313cons.htm" rel="noopener" target="_blank">Lei nº 8.313/1991, texto compilado</a>: arts. 18, 23, 26 e 29.</li><li><a href="https://www.gov.br/cultura/pt-br/acesso-a-informacao/legislacao-e-normativas/instrucao-normativa-minc-no-29-de-29-de-janeiro-de-2026" rel="noopener" target="_blank">Instrução Normativa MinC nº 29/2026</a>: arts. 21, 47, 53 e 54.</li><li><a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/cidadania-fiscal/destinacao-irpf/projetos-culturais-lei-rouanet" rel="noopener" target="_blank">Receita Federal: Projetos Culturais (Lei Rouanet)</a>.</li><li><a href="https://www.gov.br/turismo/pt-br/secretaria-especial-da-cultura/assuntos/noticias/publicado-edital-de-chamamento-publico-para-a-gestao-da-cinemateca-brasileira/comunicado-de-mecenato.pdf/@@download/file" rel="noopener" target="_blank">Secretaria Especial da Cultura: modelo de Comunicado de Mecenato</a> (modelo anterior, só como exemplo dos dados de um recibo).</li></ul><p class="src">Conferido em 02/12/2026. Em novembro de 2026, o Ministério da Cultura colocou em consulta pública uma nova instrução normativa para 2027: confira a regra que vale na data. Este guia é informativo e não é parecer jurídico nem contábil. A Norte Lab é um serviço privado, sem vínculo com o Ministério da Cultura nem com o Salic. A decisão de doar é de cada pessoa.</p></section>
+<div class="final"><h2>Do guia ao material completo</h2><p>A Norte monta o guia de doação, as mensagens, os textos de cards, as perguntas frequentes e o roteiro da campanha a partir das informações do seu projeto.</p><div class="cta-row" style="justify-content:center"><a class="cta" data-pos="guia_doacao_final" href="https://pay.kiwify.com.br/l1GtFdv" rel="noopener">Quero o kit · R$ 397</a><a class="link2" href="mailto:nortelab.co@gmail.com?subject=D%C3%BAvida%3A%20kit%20de%20capta%C3%A7%C3%A3o%20de%20patroc%C3%ADnio&body=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20antes%20de%20contratar%3A%0A%0ANome%20do%20projeto%3A%0AMinha%20d%C3%BAvida%3A%0A">Prefiro tirar dúvida por e-mail</a></div></div>
+</main>
+<div class="wrap"><footer><span>© 2026 Norte Lab · nortelab.co@gmail.com</span><span><a href="/kit-captacao-patrocinio">Kit de captação</a> · <a href="/carta-de-patrocinio-projeto-cultural">Guia: carta de patrocínio</a> · <a href="/captacao-de-patrocinio">Serviços de captação</a> · <a href="/termos-de-servico">Termos do serviço</a> · <a href="/politica-de-privacidade.html">Privacidade</a></span></footer></div>
+<div class="sticky"><div><b>Kit de captação</b><small>R$ 397 · 5 dias · pagamento único</small></div><a class="btn" data-pos="guia_doacao_barra" href="https://pay.kiwify.com.br/l1GtFdv" rel="noopener">Contratar</a></div>
+<script>
+document.querySelectorAll('a[data-pos]').forEach(function(a){a.addEventListener('click',function(){try{gtag("event","clique_comprar",{posicao:a.dataset.pos,transport_type:"beacon"});}catch(e){}});});
+document.querySelectorAll('a[data-nav]').forEach(function(a){a.addEventListener('click',function(){try{gtag("event","clique_oferta",{destino:a.dataset.nav,transport_type:"beacon"});}catch(e){}});});
+document.querySelectorAll('button[data-copy]').forEach(function(b){b.addEventListener('click',function(){var el=document.getElementById(b.dataset.copy);try{gtag("event","copiar_modelo",{modelo:b.dataset.copy});}catch(e){}function selecionar(){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Texto selecionado: copie";}try{navigator.clipboard.writeText(el.textContent).then(function(){b.textContent="Copiado";},selecionar);}catch(e){selecionar();}});});
+</script>
+</body>
+</html>
